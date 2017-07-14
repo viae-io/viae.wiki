@@ -1,5 +1,5 @@
 # Introduction
-`viae` is a middleware framework, like express, hapi and koa. The primary difference with viae is that the communication medium is abstracted; also, both the client and server can have apis. 
+`viae` is a middleware framework, like express, hapi and koa. The primary difference with viae is that the communication medium is abstracted; also, both the client and server can have APIs. i.e. Servers can make requests to clients. 
 
 # Wire | WireServer
 
@@ -69,7 +69,6 @@ via.before((ctx: ViaContext) => {
 
 returning `false` here will actually terminate any further general processing on the context - it _will_ be processed by the `after` middleware. 
 
-### Streamer
 
 ### Interceptor
 
